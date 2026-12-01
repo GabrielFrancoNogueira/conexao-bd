@@ -2,7 +2,10 @@
 
 Repositório: https://github.com/liviaalmada/conexao-bd.git
 
-Tutorial em vídeo: https://youtu.be/uGx9DCFFHu0
+Tutorial em vídeo: 
+https://youtu.be/ixW90j1OKSc?si=53Xc-iBEQliYYrtq
+
+Outros vídeos:https://youtu.be/uGx9DCFFHu0
 
 A função deste tutorial é guiá-lo na utilização de uma ferramenta CRUD pré preparada para o trabalho da disciplina de Fundamentos de Bancos de Dados.
 
